@@ -37,3 +37,7 @@ __pycache__/
 # Build / deps
 node_modules/
 dist/
+.vercel
+
+.vercel
+.env*
