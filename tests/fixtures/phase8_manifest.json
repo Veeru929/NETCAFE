@@ -1,0 +1,359 @@
+{
+  "note": "SYNTHETIC FIXTURES ONLY. No real personal/government identity data. For NetCafe Phase 8 admin-template calibration workflow testing.",
+  "generatedAt": "2026-12-11",
+  "count": 17,
+  "fixtures": [
+    {
+      "fixture": "dl_parivahan_v1_synthetic.pdf",
+      "pageWidth": 1240,
+      "pageHeight": 1754,
+      "front": {
+        "x": 0.048387,
+        "y": 0.148233,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "back": {
+        "x": 0.48871,
+        "y": 0.148233,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "category": "dl",
+      "issuer": "Parivahan / State Transport (Sarathi)",
+      "variant": "DL Card v1 (synthetic)",
+      "notes": "Synthetic DL sample; not a real licence."
+    },
+    {
+      "fixture": "dl_parivahan_v2_synthetic.pdf",
+      "pageWidth": 1240,
+      "pageHeight": 1754,
+      "front": {
+        "x": 0.064516,
+        "y": 0.296465,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "back": {
+        "x": 0.496774,
+        "y": 0.296465,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "category": "dl",
+      "issuer": "Parivahan / State Transport (Sarathi)",
+      "variant": "DL Card v2 (synthetic, alternate position)",
+      "notes": "Synthetic DL sample; alternate layout position."
+    },
+    {
+      "fixture": "ayushman_pmjay_v1_synthetic.pdf",
+      "pageWidth": 1240,
+      "pageHeight": 1754,
+      "front": {
+        "x": 0.048387,
+        "y": 0.159635,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "back": {
+        "x": 0.48871,
+        "y": 0.159635,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "category": "ayushman",
+      "issuer": "National Health Authority (PM-JAY)",
+      "variant": "Ayushman PM-JAY v1 (synthetic)",
+      "notes": "Synthetic PM-JAY card sample."
+    },
+    {
+      "fixture": "ayushman_state_cobranded_v1_synthetic.pdf",
+      "pageWidth": 1240,
+      "pageHeight": 1754,
+      "front": {
+        "x": 0.056452,
+        "y": 0.342075,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "back": {
+        "x": 0.48871,
+        "y": 0.342075,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "category": "ayushman",
+      "issuer": "State Health Scheme (co-branded PM-JAY)",
+      "variant": "State co-branded Ayushman v1 (synthetic)",
+      "notes": "Synthetic co-branded sample. Real state layouts vary."
+    },
+    {
+      "fixture": "abha_card_v1_synthetic.pdf",
+      "pageWidth": 1240,
+      "pageHeight": 1754,
+      "front": {
+        "x": 0.064516,
+        "y": 0.171038,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "back": null,
+      "category": "abha",
+      "issuer": "NHA / ABDM",
+      "variant": "ABHA card v1 (synthetic, single-sided)",
+      "notes": "Synthetic ABHA card. Not an ABHA certificate. Single-sided card representation."
+    },
+    {
+      "fixture": "apaar_abc_v1_synthetic.pdf",
+      "pageWidth": 1240,
+      "pageHeight": 1754,
+      "front": {
+        "x": 0.048387,
+        "y": 0.18244,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "back": {
+        "x": 0.48871,
+        "y": 0.18244,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "category": "apaar",
+      "issuer": "Ministry of Education / APAAR",
+      "variant": "APAAR ABC ID v1 (synthetic)",
+      "notes": "Synthetic APAAR/ABC card. Not a real student document."
+    },
+    {
+      "fixture": "pmjay_card_v1_synthetic.pdf",
+      "pageWidth": 1240,
+      "pageHeight": 1754,
+      "front": {
+        "x": 0.048387,
+        "y": 0.370582,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "back": {
+        "x": 0.48871,
+        "y": 0.370582,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "category": "pmjay",
+      "issuer": "National Health Authority (PM-JAY)",
+      "variant": "PM-JAY card v1 (synthetic)",
+      "notes": "Synthetic PM-JAY card. Distinct category from Ayushman; real layouts may overlap/vary."
+    },
+    {
+      "fixture": "health10lakh_state_v1_synthetic.pdf",
+      "pageWidth": 1240,
+      "pageHeight": 1754,
+      "front": {
+        "x": 0.048387,
+        "y": 0.18244,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "back": {
+        "x": 0.48871,
+        "y": 0.18244,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "category": "health10lakh",
+      "issuer": "State Health Scheme (sample)",
+      "variant": "10 Lakh Health Card v1 (synthetic state variant)",
+      "notes": "Synthetic state-scheme sample. Real state layouts vary; do not assume universal format."
+    },
+    {
+      "fixture": "eshram_v1_synthetic.pdf",
+      "pageWidth": 1240,
+      "pageHeight": 1754,
+      "front": {
+        "x": 0.048387,
+        "y": 0.18244,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "back": {
+        "x": 0.48871,
+        "y": 0.18244,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "category": "eshram",
+      "issuer": "Ministry of Labour & Employment",
+      "variant": "e-Shram card v1 (synthetic)",
+      "notes": "Synthetic e-Shram sample. Do not confuse e-Shram UAN with EPFO UAN card."
+    },
+    {
+      "fixture": "uan_epfo_v1_synthetic.pdf",
+      "pageWidth": 1240,
+      "pageHeight": 1754,
+      "front": {
+        "x": 0.048387,
+        "y": 0.342075,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "back": {
+        "x": 0.48871,
+        "y": 0.342075,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "category": "uan",
+      "issuer": "EPFO",
+      "variant": "EPFO UAN card v1 (synthetic)",
+      "notes": "Synthetic EPFO UAN sample. Distinct from e-Shram."
+    },
+    {
+      "fixture": "udid_v1_synthetic.pdf",
+      "pageWidth": 1240,
+      "pageHeight": 1754,
+      "front": {
+        "x": 0.048387,
+        "y": 0.18244,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "back": {
+        "x": 0.48871,
+        "y": 0.18244,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "category": "udid",
+      "issuer": "DEPwD / State UDID",
+      "variant": "UDID card v1 (synthetic)",
+      "notes": "Synthetic UDID card sample. Not a disability certificate."
+    },
+    {
+      "fixture": "kisan_pmkisan_v1_synthetic.pdf",
+      "pageWidth": 1240,
+      "pageHeight": 1754,
+      "front": {
+        "x": 0.048387,
+        "y": 0.148233,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "back": {
+        "x": 0.48871,
+        "y": 0.148233,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "category": "kisan",
+      "issuer": "PM-KISAN",
+      "variant": "PM-KISAN beneficiary card v1 (synthetic)",
+      "notes": "Synthetic PM-KISAN sample. Distinct from KCC/State Farmer ID."
+    },
+    {
+      "fixture": "kisan_kcc_v1_synthetic.pdf",
+      "pageWidth": 1240,
+      "pageHeight": 1754,
+      "front": {
+        "x": 0.048387,
+        "y": 0.330673,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "back": {
+        "x": 0.48871,
+        "y": 0.330673,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "category": "kisan",
+      "issuer": "Bank / KCC",
+      "variant": "Kisan Credit Card (KCC) v1 (synthetic)",
+      "notes": "Synthetic KCC sample. Distinct from PM-KISAN/State Farmer ID."
+    },
+    {
+      "fixture": "kisan_farmerid_state_v1_synthetic.pdf",
+      "pageWidth": 1240,
+      "pageHeight": 1754,
+      "front": {
+        "x": 0.048387,
+        "y": 0.513113,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "back": {
+        "x": 0.48871,
+        "y": 0.513113,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "category": "kisan",
+      "issuer": "State Farmer Registry (sample)",
+      "variant": "State Farmer ID v1 (synthetic)",
+      "notes": "Synthetic state Farmer Registry ID sample. Distinct from PM-KISAN/KCC."
+    },
+    {
+      "fixture": "labour_up_bocw_v1_synthetic.pdf",
+      "pageWidth": 1240,
+      "pageHeight": 1754,
+      "front": {
+        "x": 0.048387,
+        "y": 0.148233,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "back": {
+        "x": 0.48871,
+        "y": 0.148233,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "category": "labour",
+      "issuer": "Uttar Pradesh BOCW Board",
+      "variant": "UP BOCW Labour Card v1 (synthetic)",
+      "notes": "Synthetic UP labour/BOCW sample. Real layouts vary by state and revision."
+    },
+    {
+      "fixture": "labour_bihar_bocw_v1_synthetic.pdf",
+      "pageWidth": 1240,
+      "pageHeight": 1754,
+      "front": {
+        "x": 0.056452,
+        "y": 0.342075,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "back": {
+        "x": 0.48871,
+        "y": 0.342075,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "category": "labour",
+      "issuer": "Bihar BOCW Board",
+      "variant": "Bihar BOCW Labour Card v1 (synthetic)",
+      "notes": "Synthetic Bihar labour/BOCW sample. Real layouts vary."
+    },
+    {
+      "fixture": "labour_rajasthan_bocw_v1_synthetic.pdf",
+      "pageWidth": 1240,
+      "pageHeight": 1754,
+      "front": {
+        "x": 0.048387,
+        "y": 0.541619,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "back": {
+        "x": 0.48871,
+        "y": 0.541619,
+        "w": 0.408065,
+        "h": 0.18187
+      },
+      "category": "labour",
+      "issuer": "Rajasthan BOCW Board",
+      "variant": "Rajasthan BOCW Labour Card v1 (synthetic)",
+      "notes": "Synthetic Rajasthan labour/BOCW sample. Real layouts vary."
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+/* Simple pages */
+.simple-page { padding-bottom: 40px; }
+.simple-hero {
+  padding: 44px 0 32px;
+  background: linear-gradient(180deg, var(--accent-soft-2) 0%, var(--bg) 100%);
+  border-bottom: 1px solid var(--border-light);
+}
+.simple-hero-inner { max-width: 860px; }
+.simple-title {
+  font-family: var(--font-display);
+  font-size: clamp(32px, 5vw, 52px);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin-bottom: 16px;
+  text-wrap: balance;
+}
+.simple-lead {
+  font-size: 18px;
+  line-height: 1.85;
+  color: var(--ink-muted);
+  max-width: 760px;
+}
+.simple-hero-actions { margin-top: 24px; display: flex; gap: 12px; flex-wrap: wrap; }
+.simple-body { padding: 40px 0 64px; }
+.simple-content {
+  max-width: 860px;
+}
+.simple-content.wide { max-width: 100%; }
+.prose-block {
+  margin-bottom: 32px;
+}
+.prose-block h2 {
+  font-family: var(--font-display);
+  font-size: 28px;
+  color: var(--ink);
+  margin-bottom: 12px;
+  letter-spacing: -0.01em;
+}
+.prose-block h3 {
+  font-family: var(--font-display);
+  font-size: 20px;
+  color: var(--ink);
+  margin-bottom: 8px;
+  margin-top: 20px;
+}
+.prose-block p {
+  font-size: 16px;
+  line-height: 1.9;
+  color: var(--ink-muted);
+  margin-bottom: 14px;
+}
+.prose-block ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.prose-block li {
+  position: relative;
+  padding-left: 20px;
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--ink-muted);
+}
+.prose-block li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.7em;
+  width: 6px;
+  height: 6px;
+  background: var(--accent);
+  border-radius: 999px;
+}
+.prose-block a { font-weight: 600; }
+.prose-card {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 28px;
+  margin-bottom: 20px;
+}
+.prose-card h2 { margin-top: 0; }
+
+/* Notfound */
+.notfound-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  max-width: 860px;
+}
+.notfound-link {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 20px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: all var(--transition);
+}
+.notfound-link:hover { border-color: color-mix(in srgb, var(--accent) 30%, var(--border)); color: var(--accent); transform: translateY(-1px); }
+.notfound-link span { color: var(--accent); }
+
+/* Contact */
+.contact-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+}
+.contact-card {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 28px;
+}
+.contact-card h2 {
+  font-family: var(--font-display);
+  font-size: 26px;
+  color: var(--ink);
+  margin-bottom: 10px;
+}
+.contact-card > p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--ink-muted);
+  margin-bottom: 22px;
+}
+.form-grid { display: flex; flex-direction: column; gap: 16px; }
+.form-field label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 8px;
+}
+.form-field textarea.text-input {
+  min-height: 140px;
+  resize: vertical;
+  line-height: 1.6;
+}
+.contact-details { display: flex; flex-direction: column; gap: 18px; }
+.contact-detail {
+  padding: 20px 0;
+  border-bottom: 1px dashed var(--border);
+}
+.contact-detail:last-child { border-bottom: none; padding-bottom: 0; }
+.contact-detail:first-of-type { padding-top: 0; }
+.contact-detail h3 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+.contact-detail p, .contact-detail a {
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--ink-muted);
+}
+.contact-detail a { color: var(--accent); font-weight: 600; }
+
+@media (max-width: 860px) {
+  .contact-layout { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .notfound-links { grid-template-columns: 1fr; }
+  .simple-lead { font-size: 16px; }
+}

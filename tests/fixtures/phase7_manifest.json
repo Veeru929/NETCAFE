@@ -1,0 +1,347 @@
+{
+  "note": "SYNTHETIC FIXTURES ONLY. No real personal/government identity data. For NetCafe Phase 7 template calibration workflow testing.",
+  "fixtures": [
+    {
+      "file": "tests/fixtures/pan_protean_synthetic.pdf",
+      "purpose": "Synthetic Protean/NSDL e-PAN layout (bottom side-by-side). For admin template calibration test.",
+      "expected": {
+        "category": "pan",
+        "issuer": "Protean / NSDL",
+        "front": {
+          "x": 0.059855,
+          "y": 0.699872,
+          "w": 0.423216,
+          "h": 0.188542
+        },
+        "back": {
+          "x": 0.507255,
+          "y": 0.699872,
+          "w": 0.423216,
+          "h": 0.188542
+        }
+      },
+      "meta": {
+        "variant": "protean",
+        "issuer": "Protean / NSDL",
+        "page_px": {
+          "w": 1654,
+          "h": 2339
+        },
+        "front_rect_px": {
+          "x": 99,
+          "y": 1637,
+          "w": 700,
+          "h": 441
+        },
+        "front_rect_norm": {
+          "x": 0.059855,
+          "y": 0.699872,
+          "w": 0.423216,
+          "h": 0.188542
+        },
+        "back_rect_px": {
+          "x": 839,
+          "y": 1637,
+          "w": 700,
+          "h": 441
+        },
+        "back_rect_norm": {
+          "x": 0.507255,
+          "y": 0.699872,
+          "w": 0.423216,
+          "h": 0.188542
+        },
+        "single_sided": false
+      }
+    },
+    {
+      "file": "tests/fixtures/pan_utiitsl_synthetic.pdf",
+      "purpose": "Synthetic UTIITSL e-PAN layout (different position). For admin template calibration test.",
+      "expected": {
+        "category": "pan",
+        "issuer": "UTIITSL",
+        "front": {
+          "x": 0.079807,
+          "y": 0.619923,
+          "w": 0.411125,
+          "h": 0.182984
+        },
+        "back": {
+          "x": 0.509069,
+          "y": 0.619923,
+          "w": 0.411125,
+          "h": 0.182984
+        }
+      },
+      "meta": {
+        "variant": "utiitsl",
+        "issuer": "UTIITSL",
+        "page_px": {
+          "w": 1654,
+          "h": 2339
+        },
+        "front_rect_px": {
+          "x": 132,
+          "y": 1450,
+          "w": 680,
+          "h": 428
+        },
+        "front_rect_norm": {
+          "x": 0.079807,
+          "y": 0.619923,
+          "w": 0.411125,
+          "h": 0.182984
+        },
+        "back_rect_px": {
+          "x": 842,
+          "y": 1450,
+          "w": 680,
+          "h": 428
+        },
+        "back_rect_norm": {
+          "x": 0.509069,
+          "y": 0.619923,
+          "w": 0.411125,
+          "h": 0.182984
+        },
+        "single_sided": false
+      }
+    },
+    {
+      "file": "tests/fixtures/pan_instant_epan_synthetic.pdf",
+      "purpose": "Synthetic Income Tax Instant e-PAN layout (single-sided, upper position). For admin template calibration test.",
+      "expected": {
+        "category": "pan",
+        "issuer": "Income Tax Department",
+        "front": {
+          "x": 0.099758,
+          "y": 0.179991,
+          "w": 0.423216,
+          "h": 0.188542
+        },
+        "back": null
+      },
+      "meta": {
+        "variant": "instant",
+        "issuer": "Income Tax Department",
+        "page_px": {
+          "w": 1654,
+          "h": 2339
+        },
+        "front_rect_px": {
+          "x": 165,
+          "y": 421,
+          "w": 700,
+          "h": 441
+        },
+        "front_rect_norm": {
+          "x": 0.099758,
+          "y": 0.179991,
+          "w": 0.423216,
+          "h": 0.188542
+        },
+        "back_rect_px": null,
+        "back_rect_norm": null,
+        "single_sided": true
+      }
+    },
+    {
+      "file": "tests/fixtures/epic_v1_synthetic.pdf",
+      "purpose": "Synthetic e-EPIC v1 layout (upper side-by-side). For admin template calibration test.",
+      "expected": {
+        "category": "voter",
+        "issuer": "ECI",
+        "front": {
+          "x": 0.069528,
+          "y": 0.179991,
+          "w": 0.392987,
+          "h": 0.174861
+        },
+        "back": {
+          "x": 0.486699,
+          "y": 0.179991,
+          "w": 0.392987,
+          "h": 0.174861
+        }
+      },
+      "meta": {
+        "variant": "v1",
+        "issuer": "ECI",
+        "page_px": {
+          "w": 1654,
+          "h": 2339
+        },
+        "front_rect_px": {
+          "x": 115,
+          "y": 421,
+          "w": 650,
+          "h": 409
+        },
+        "front_rect_norm": {
+          "x": 0.069528,
+          "y": 0.179991,
+          "w": 0.392987,
+          "h": 0.174861
+        },
+        "back_rect_px": {
+          "x": 805,
+          "y": 421,
+          "w": 650,
+          "h": 409
+        },
+        "back_rect_norm": {
+          "x": 0.486699,
+          "y": 0.179991,
+          "w": 0.392987,
+          "h": 0.174861
+        },
+        "single_sided": false
+      }
+    },
+    {
+      "file": "tests/fixtures/epic_v2_synthetic.pdf",
+      "purpose": "Synthetic e-EPIC v2 layout (mid position). For admin template calibration test.",
+      "expected": {
+        "category": "voter",
+        "issuer": "ECI",
+        "front": {
+          "x": 0.059855,
+          "y": 0.379649,
+          "w": 0.405079,
+          "h": 0.180419
+        },
+        "back": {
+          "x": 0.483071,
+          "y": 0.379649,
+          "w": 0.405079,
+          "h": 0.180419
+        }
+      },
+      "meta": {
+        "variant": "v2",
+        "issuer": "ECI",
+        "page_px": {
+          "w": 1654,
+          "h": 2339
+        },
+        "front_rect_px": {
+          "x": 99,
+          "y": 888,
+          "w": 670,
+          "h": 422
+        },
+        "front_rect_norm": {
+          "x": 0.059855,
+          "y": 0.379649,
+          "w": 0.405079,
+          "h": 0.180419
+        },
+        "back_rect_px": {
+          "x": 799,
+          "y": 888,
+          "w": 670,
+          "h": 422
+        },
+        "back_rect_norm": {
+          "x": 0.483071,
+          "y": 0.379649,
+          "w": 0.405079,
+          "h": 0.180419
+        },
+        "single_sided": false
+      }
+    },
+    {
+      "file": "tests/fixtures/epic_v3_single_sided_synthetic.pdf",
+      "purpose": "Synthetic e-EPIC v3 layout (single-sided/front only). For admin template calibration test.",
+      "expected": {
+        "category": "voter",
+        "issuer": "ECI",
+        "front": {
+          "x": 0.079807,
+          "y": 0.279607,
+          "w": 0.399033,
+          "h": 0.177854
+        },
+        "back": null
+      },
+      "meta": {
+        "variant": "v3",
+        "issuer": "ECI",
+        "page_px": {
+          "w": 1654,
+          "h": 2339
+        },
+        "front_rect_px": {
+          "x": 132,
+          "y": 654,
+          "w": 660,
+          "h": 416
+        },
+        "front_rect_norm": {
+          "x": 0.079807,
+          "y": 0.279607,
+          "w": 0.399033,
+          "h": 0.177854
+        },
+        "back_rect_px": null,
+        "back_rect_norm": null,
+        "single_sided": true
+      }
+    },
+    {
+      "file": "tests/fixtures/pan_protean_password_synthetic.pdf",
+      "purpose": "Password-protected synthetic Protean e-PAN layout. For password-handling test.",
+      "expected": {
+        "category": "pan",
+        "issuer": "Protean / NSDL",
+        "password": "01011990",
+        "front": {
+          "x": 0.059855,
+          "y": 0.699872,
+          "w": 0.423216,
+          "h": 0.188542
+        },
+        "back": {
+          "x": 0.507255,
+          "y": 0.699872,
+          "w": 0.423216,
+          "h": 0.188542
+        }
+      },
+      "meta": {
+        "variant": "protean",
+        "issuer": "Protean / NSDL",
+        "page_px": {
+          "w": 1654,
+          "h": 2339
+        },
+        "front_rect_px": {
+          "x": 99,
+          "y": 1637,
+          "w": 700,
+          "h": 441
+        },
+        "front_rect_norm": {
+          "x": 0.059855,
+          "y": 0.699872,
+          "w": 0.423216,
+          "h": 0.188542
+        },
+        "back_rect_px": {
+          "x": 839,
+          "y": 1637,
+          "w": 700,
+          "h": 441
+        },
+        "back_rect_norm": {
+          "x": 0.507255,
+          "y": 0.699872,
+          "w": 0.423216,
+          "h": 0.188542
+        },
+        "single_sided": false
+      }
+    }
+  ]
+}

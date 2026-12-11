@@ -1,0 +1,52 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 615 >>
+stream
+BT
+/F2 18 Tf
+50 781.89 Td
+(UNIQUE IDENTIFICATION AUTHORITY OF INDIA) Tj
+/F1 12 Tf
+1 0 0 1 50 751.9 Tm (Government of India) Tj
+1 0 0 1 50 733.9 Tm (Aadhaar) Tj
+1 0 0 1 50 715.9 Tm (Mera Aadhaar, Meri Pehchaan) Tj
+1 0 0 1 50 697.9 Tm (Name: DEMO PERSON \(SAMPLE\)) Tj
+1 0 0 1 50 679.9 Tm (DOB: 01/01/1990   Gender: MALE) Tj
+1 0 0 1 50 661.9 Tm (XXXX XXXX 1234) Tj
+1 0 0 1 50 643.9 Tm (This is a synthetic test fixture. Not a real Aadhaar.) Tj
+1 0 0 1 50 625.9 Tm (Bottom cutout area simulated for layout test.) Tj
+ET
+0.8 0.8 0.8 RG 1 w 40 40 515.276 761.89 re S
+0.2 0.4 0.8 RG 2 w 50 731.89 495.27599999999995 0 re S
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.276 841.890] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000932 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1076
+%%EOF

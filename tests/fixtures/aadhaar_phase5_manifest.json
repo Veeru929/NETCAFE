@@ -1,0 +1,248 @@
+[
+  {
+    "name": "aadhaar_bottom_v1_synthetic.pdf",
+    "category": "aadhaar",
+    "description": "Synthetic Aadhaar-style bottom cutout (v1 position). Fictional.",
+    "layout": "bottom-v1",
+    "front_box": [
+      99,
+      1637,
+      700,
+      441
+    ],
+    "back_box": [
+      849,
+      1637,
+      700,
+      441
+    ]
+  },
+  {
+    "name": "aadhaar_bottom_v2_synthetic.pdf",
+    "category": "aadhaar",
+    "description": "Synthetic Aadhaar-style bottom cutout lower (v2). Fictional.",
+    "layout": "bottom-v2",
+    "front_box": [
+      99,
+      1719,
+      700,
+      441
+    ],
+    "back_box": [
+      849,
+      1719,
+      700,
+      441
+    ]
+  },
+  {
+    "name": "aadhaar_bottom_v3_synthetic.pdf",
+    "category": "aadhaar",
+    "description": "Synthetic Aadhaar-style higher bottom cutout (v3). Fictional.",
+    "layout": "bottom-v3",
+    "front_box": [
+      99,
+      1555,
+      700,
+      441
+    ],
+    "back_box": [
+      849,
+      1555,
+      700,
+      441
+    ]
+  },
+  {
+    "name": "aadhaar_mid_v1_synthetic.pdf",
+    "category": "aadhaar",
+    "description": "Synthetic Aadhaar-style middle layout. Fictional.",
+    "layout": "middle-v1",
+    "front_box": [
+      99,
+      1005,
+      700,
+      441
+    ],
+    "back_box": [
+      849,
+      1005,
+      700,
+      441
+    ]
+  },
+  {
+    "name": "aadhaar_top_masked_synthetic.pdf",
+    "category": "aadhaar",
+    "description": "Synthetic masked Aadhaar-style top layout. Fictional masked number.",
+    "layout": "top-masked-v1",
+    "masked": true,
+    "front_box": [
+      99,
+      257,
+      700,
+      441
+    ],
+    "back_box": [
+      849,
+      257,
+      700,
+      441
+    ]
+  },
+  {
+    "name": "aadhaar_bottom_letter_synthetic.pdf",
+    "category": "aadhaar",
+    "description": "Synthetic Aadhaar-style bottom cutout on Letter-sized page. Fictional.",
+    "layout": "bottom-letter",
+    "page": "letter",
+    "front_box": [
+      102,
+      1540,
+      700,
+      441
+    ],
+    "back_box": [
+      852,
+      1540,
+      700,
+      441
+    ]
+  },
+  {
+    "name": "aadhaar_bottom_shifted_synthetic.pdf",
+    "category": "aadhaar",
+    "description": "Synthetic Aadhaar-style bottom cutout shifted slightly. Fictional.",
+    "layout": "bottom-shifted",
+    "front_box": [
+      134,
+      1662,
+      700,
+      441
+    ],
+    "back_box": [
+      884,
+      1662,
+      700,
+      441
+    ]
+  },
+  {
+    "name": "aadhaar_bottom_hires_synthetic.pdf",
+    "category": "aadhaar",
+    "description": "Synthetic Aadhaar-style bottom cutout at 300DPI-equivalent image size. Fictional.",
+    "layout": "bottom-hires",
+    "front_box": [
+      148,
+      2455,
+      1050,
+      662
+    ],
+    "back_box": [
+      1273,
+      2455,
+      1050,
+      662
+    ]
+  },
+  {
+    "name": "aadhaar_bottom_rotated90_synthetic.pdf",
+    "category": "aadhaar",
+    "description": "Rotated 90deg version of synthetic Aadhaar bottom v1. Fictional.",
+    "layout": "bottom-v1-rotated90"
+  },
+  {
+    "name": "aadhaar_scan_style_synthetic.pdf",
+    "category": "aadhaar",
+    "description": "Synthetic scanned/noisy Aadhaar-style image-only PDF. Fictional.",
+    "layout": "bottom-scan",
+    "front_box": [
+      99,
+      1637,
+      700,
+      441
+    ],
+    "back_box": [
+      849,
+      1637,
+      700,
+      441
+    ]
+  },
+  {
+    "name": "aadhaar_password_synthetic.pdf",
+    "category": "aadhaar",
+    "description": "Password-protected synthetic Aadhaar-style PDF (password: Test@1234). Fictional.",
+    "layout": "bottom-v1-password",
+    "password": "Test@1234"
+  },
+  {
+    "name": "aadhaar_side_by_side_synthetic.pdf",
+    "category": "aadhaar",
+    "description": "Synthetic Aadhaar-style side-by-side front/back. Fictional.",
+    "layout": "side-by-side",
+    "front_box": [
+      99,
+      1637,
+      700,
+      441
+    ],
+    "back_box": [
+      849,
+      1637,
+      700,
+      441
+    ]
+  },
+  {
+    "name": "aadhaar_single_front_synthetic.pdf",
+    "category": "aadhaar",
+    "description": "Synthetic Aadhaar-style single-sided front-only page. Fictional.",
+    "layout": "single-front",
+    "front_box": [
+      99,
+      1637,
+      700,
+      441
+    ],
+    "back_box": null
+  },
+  {
+    "name": "aadhaar_regression_bottom_number_synthetic.pdf",
+    "category": "aadhaar",
+    "description": "REGRESSION: synthetic Aadhaar-style with fictional number and bottom marker very close to lower card edge; back has QR/bottom markers. Must NOT be clipped.",
+    "layout": "bottom-regression",
+    "regression": true,
+    "front_box": [
+      99,
+      1637,
+      700,
+      441
+    ],
+    "back_box": [
+      849,
+      1637,
+      700,
+      441
+    ]
+  },
+  {
+    "name": "aadhaar_regression_shifted_bottom_synthetic.pdf",
+    "category": "aadhaar",
+    "description": "REGRESSION: shifted synthetic Aadhaar-style with bottom number/marker near edge. Fictional.",
+    "layout": "bottom-regression-shifted",
+    "regression": true,
+    "front_box": [
+      117,
+      1660,
+      700,
+      441
+    ],
+    "back_box": [
+      867,
+      1660,
+      700,
+      441
+    ]
+  }
+]

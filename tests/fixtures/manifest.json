@@ -1,0 +1,86 @@
+[
+  {
+    "name": "aadhaar_style_reference.png",
+    "size": 175895
+  },
+  {
+    "name": "aadhaar_style_source.png",
+    "size": 175895
+  },
+  {
+    "name": "aadhaar_style_synthetic.pdf",
+    "size": 386119
+  },
+  {
+    "name": "epic_style_source.png",
+    "size": 131268
+  },
+  {
+    "name": "epic_style_synthetic.pdf",
+    "size": 283836
+  },
+  {
+    "name": "image_only.pdf",
+    "size": 317735
+  },
+  {
+    "name": "landscape_a4.pdf",
+    "size": 1043
+  },
+  {
+    "name": "large_12page.pdf",
+    "size": 10482
+  },
+  {
+    "name": "letter_size.pdf",
+    "size": 965
+  },
+  {
+    "name": "multipage_3.pdf",
+    "size": 2102
+  },
+  {
+    "name": "pan_style_source.png",
+    "size": 128599
+  },
+  {
+    "name": "pan_style_synthetic.pdf",
+    "size": 293213
+  },
+  {
+    "name": "password_JADH2010.pdf",
+    "size": 1484
+  },
+  {
+    "name": "password_protected.pdf",
+    "size": 1484
+  },
+  {
+    "name": "rotated_90.pdf",
+    "size": 1119
+  },
+  {
+    "name": "sample_photo.jpg",
+    "size": 362493
+  },
+  {
+    "name": "sample_photo.png",
+    "size": 382462
+  },
+  {
+    "name": "small_page.pdf",
+    "size": 916
+  },
+  {
+    "name": "text_normal.pdf",
+    "size": 1239
+  },
+  {
+    "name": "vector_graphics.pdf",
+    "size": 2629
+  },
+  {
+    "name": "wide_image.jpg",
+    "size": 81624
+  }
+]

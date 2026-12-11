@@ -1,0 +1,47 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 301 >>
+stream
+BT
+/F2 18 Tf
+50 732 Td
+(SYNTHETIC LETTER-SIZE PDF) Tj
+/F1 12 Tf
+1 0 0 1 50 702.0 Tm (US Letter page \(612x792 pt\).) Tj
+1 0 0 1 50 684.0 Tm (Tests non-A4 dimensions.) Tj
+1 0 0 1 50 666.0 Tm (Bottom marker: LETTER-BOTTOM) Tj
+ET
+0.8 0.8 0.8 RG 1 w 40 40 532 712 re S
+0.2 0.4 0.8 RG 2 w 50 682 512 0 re S
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612.000 792.000] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000618 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+762
+%%EOF
