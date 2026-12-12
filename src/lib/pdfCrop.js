@@ -1952,14 +1952,14 @@ export function composeA4Single(frontCanvas, backCanvas, { title = '' } = {}) {
   return sheet;
 }
 
-function drawCutBorder(ctx, x, y, w, h) {
+function drawCutBorder(ctx, x, y, w, h, markLen = 18) {
   ctx.save();
   ctx.strokeStyle = '#111111';
   ctx.lineWidth = 2;
   ctx.setLineDash([]);
   ctx.strokeRect(x, y, w, h);
-  // corner marks
-  const m = 18;
+  // corner marks (shorten them when the rows sit close together)
+  const m = Math.max(6, Math.min(18, markLen));
   ctx.lineWidth = 1.5;
   ctx.strokeStyle = '#555555';
   // top-left
@@ -2046,53 +2046,72 @@ export function composeA4MultiPages(cards, { showLabels = false, layout = 'side-
   };
 }
 
-function planA4Layout(cards, mode, { showLabels }) {
-  // Page margins/gaps
-  const topMargin = mmToPx(10);
-  const bottomMargin = mmToPx(10);
-  const sideMargin = mmToPx(8);
-  const colGap = mmToPx(4);
-  const rowGap = mmToPx(4);
-  const labelH = 0; // no text labels on final output
-  const sideLabelH = 0; // no FRONT/BACK text labels on final output
+// Spacing presets, from roomy to tight. The plan picks the first preset that puts
+// every card on ONE A4 page, so 5 CR80 cards fit on a single sheet.
+const SPACING_PRESETS = [
+  { marginMm: 10, gapMm: 4 },
+  { marginMm: 8, gapMm: 3 },
+  { marginMm: 6, gapMm: 2 },
+  { marginMm: 5, gapMm: 1.5 },
+];
+
+function buildA4Plan(cards, mode, { marginMm, gapMm }, cardW, cardH) {
+  const topMargin = mmToPx(marginMm);
+  const sideMargin = mmToPx(marginMm);
+  const colGap = mmToPx(gapMm);
+  const rowGap = mmToPx(gapMm);
   const headerH = 0; // no header text on final output
   const footerH = 0; // no footer text on final output
+  const labelH = 0; // no text labels on final output
+  const sideLabelH = 0; // no FRONT/BACK text labels on final output
   const usableW = A4.widthPx - sideMargin * 2;
-  const usableH = A4.heightPx - topMargin - bottomMargin - headerH - footerH;
+  const usableH = A4.heightPx - topMargin - topMargin - headerH - footerH;
 
-  // For simplicity use the max card size on the page (preserves physical size for each)
+  let blockW, blockH;
+  if (mode === 'stacked') {
+    // front above back
+    blockW = cardW;
+    blockH = cardH + mmToPx(2) + cardH;
+  } else {
+    // side-by-side (default)
+    blockW = cardW * 2 + colGap;
+    blockH = cardH;
+  }
+
+  const colsPerRow = Math.max(1, Math.floor((usableW + colGap) / (blockW + colGap)));
+  const rowsPerPage = Math.max(1, Math.floor((usableH + rowGap) / (blockH + rowGap)));
+  const cardsPerPage = Math.max(1, colsPerRow * rowsPerPage);
+  const pageCount = Math.max(1, Math.ceil(cards.length / cardsPerPage));
+  const fits = blockW <= usableW && blockH <= usableH;
+
+  return { mode, fits, cardsPerPage, pageCount, colsPerRow, rowsPerPage, cardW, cardH, blockW, blockH, colGap, rowGap, topMargin, sideMargin, headerH, footerH, labelH, sideLabelH, usableW, usableH };
+}
+
+function planA4Layout(cards, mode, { showLabels } = {}) {
+  // Use the max card size on the page (preserves the physical size of each card)
   const maxWmm = Math.max(...cards.map(c => c.widthMm));
   const maxHmm = Math.max(...cards.map(c => c.heightMm));
   const cardW = mmToPx(maxWmm);
   const cardH = mmToPx(maxHmm);
 
-  let blockW, blockH, colsPerRow, rowsPerPage;
-  if (mode === 'stacked') {
-    // front above back
-    blockW = cardW;
-    blockH = labelH + cardH + sideLabelH + mmToPx(2) + cardH + sideLabelH;
-    colsPerRow = Math.max(1, Math.floor((usableW + colGap) / (blockW + colGap)));
-    rowsPerPage = Math.max(1, Math.floor((usableH + rowGap) / (blockH + rowGap)));
-  } else {
-    // side-by-side (default)
-    blockW = cardW * 2 + colGap;
-    blockH = labelH + cardH + sideLabelH;
-    colsPerRow = Math.max(1, Math.floor((usableW + colGap) / (blockW + colGap)));
-    rowsPerPage = Math.max(1, Math.floor((usableH + rowGap) / (blockH + rowGap)));
+  let plan = null;
+  for (const preset of SPACING_PRESETS) {
+    plan = buildA4Plan(cards, mode, preset, cardW, cardH);
+    if (plan.fits && plan.pageCount === 1) break;
   }
 
-  const cardsPerPage = Math.max(1, colsPerRow * rowsPerPage);
-  const pageCount = Math.max(1, Math.ceil(cards.length / cardsPerPage));
-  const ok = (blockW <= usableW && blockH <= usableH);
+  const ok = plan.fits;
   let warning = '';
   if (!ok) warning = 'Cards do not fit at the configured physical size on one A4 page with this layout.';
-  else if (pageCount > 1) warning = `Cards do not fit on one A4 page at correct physical size; using ${pageCount} pages.`;
-  return { mode, ok: ok && pageCount === 1 ? true : (ok ? true : false), cardsPerPage, pageCount, colsPerRow, rowsPerPage, cardW, cardH, blockW, blockH, colGap, rowGap, topMargin, sideMargin, headerH, footerH, labelH, sideLabelH, usableW, usableH, warning: ok ? (pageCount > 1 ? warning : '') : warning };
+  else if (plan.pageCount > 1) warning = `Cards do not fit on one A4 page at correct physical size; using ${plan.pageCount} pages.`;
+  return { ...plan, ok, warning };
 }
 
 function renderPlannedPages(cards, plan, { showLabels, title }) {
   const pages = [];
   const { cardsPerPage, pageCount, colsPerRow, cardW, cardH, blockW, blockH, colGap, rowGap, topMargin, sideMargin, headerH, labelH, sideLabelH, mode } = plan;
+  // Shorter corner marks when rows sit close together, so marks never cross.
+  const markLen = Math.max(6, Math.min(18, Math.floor(Math.min(colGap, rowGap) / 2) - 1));
   const total = Math.max(1, pageCount);
 
   for (let p = 0; p < total; p++) {
@@ -2122,22 +2141,22 @@ function renderPlannedPages(cards, plan, { showLabels, title }) {
         // front on top, back below
         if (card.frontCanvas) drawCardFitted(ctx, card.frontCanvas, x, topY, cardW, cardH);
         else drawPlaceholder(ctx, x, topY, cardW, cardH, '');
-        drawCutBorder(ctx, x, topY, cardW, cardH);
+        drawCutBorder(ctx, x, topY, cardW, cardH, markLen);
 
         const by = topY + cardH + sideLabelH + mmToPx(2);
         if (card.backCanvas) drawCardFitted(ctx, card.backCanvas, x, by, cardW, cardH);
         else drawPlaceholder(ctx, x, by, cardW, cardH, '');
-        drawCutBorder(ctx, x, by, cardW, cardH);
+        drawCutBorder(ctx, x, by, cardW, cardH, markLen);
       } else {
         // side-by-side
         if (card.frontCanvas) drawCardFitted(ctx, card.frontCanvas, x, topY, cardW, cardH);
         else drawPlaceholder(ctx, x, topY, cardW, cardH, '');
-        drawCutBorder(ctx, x, topY, cardW, cardH);
+        drawCutBorder(ctx, x, topY, cardW, cardH, markLen);
 
         const bx = x + cardW + colGap;
         if (card.backCanvas) drawCardFitted(ctx, card.backCanvas, bx, topY, cardW, cardH);
         else drawPlaceholder(ctx, bx, topY, cardW, cardH, '');
-        drawCutBorder(ctx, bx, topY, cardW, cardH);
+        drawCutBorder(ctx, bx, topY, cardW, cardH, markLen);
       }
     });
 
